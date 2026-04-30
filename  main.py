@@ -147,3 +147,8 @@ print("3. outputs/confusion_matrix.png")
 print("4. outputs/feature_importance.png")
 print("5. outputs/feature_importance.csv")
 print("6. models/churn_model.pkl")
+import pickle
+
+# Save trained model
+pickle.dump(model, open('model.pkl', 'wb'))
+print("Model saved successfully")
